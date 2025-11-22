@@ -6,6 +6,10 @@
         <small><?=getRoleName($_SESSION['role'])?></small>
     </div>
     <hr>
-    <a href="views_dashboard_index.php" class="btn btn-primary w-100 mb-2">Dashboard</a>
-    <a href="../../handles/handles_logout.php" class="btn btn-danger w-100">Đăng xuất</a>
+    <a href="/Project/views/dashboard/views_dashboard_index.php" class="btn btn-primary w-100 mb-2">Dashboard</a>
+    <a href="../club/views_club_list.php" class="list-group-item list-group-item-action text-white bg-dark border-0">
+    <i class="bi bi-building"></i> Danh sách CLB</a>
+    <a href="/Project/handles/handles_logout.php" class="btn btn-danger w-100 mt-3">
+    <i class="bi bi-box-arrow-right"></i> Đăng xuất
+</a>
 </div>

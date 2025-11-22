@@ -1,10 +1,9 @@
 <?php
-// index.php - Trang chủ công khai - ĐÃ FIX HOÀN HẢO: không giật, ảnh hiện, đường dẫn đúng
 require_once __DIR__ . '/functions/functions_common.php';
 require_once __DIR__ . '/database.php';
 
 if (isLoggedIn()) {
-    redirect('views/dashboard/views_dashboard_index.php');
+    redirect('/Project/views/dashboard/views_dashboard_index.php');
 }
 
 $clubs = [];
@@ -57,7 +56,7 @@ try {
                     <li class="nav-item"><a class="nav-link" href="#features">Tính năng</a></li>
                     <li class="nav-item"><a class="nav-link" href="#clubs">Câu lạc bộ</a></li>
                     <li class="nav-item ms-3">
-                        <a href="views/auth/views_auth_login.php" class="btn btn-outline-light px-4">Đăng nhập</a>
+                        <a href="Project/views/auth/views_auth_login.php" class="btn btn-outline-light px-4">Đăng nhập</a>
                     </li>
                     <li class="nav-item ms-2">
                         <a href="views/auth/register.php" class="btn btn-primary px-4">Đăng ký</a>
