@@ -1,0 +1,21 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: #f4f6f9; color: #333; line-height: 1.6; }
+.container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 20px; }
+
+header { background: #2c3e50; color: white; padding: 1rem 0; }
+header .container { display: flex; justify-content: space-between; align-items: center; }
+header nav a { color: white; margin: 0 15px; text-decoration: none; }
+header .user-menu img.avatar { width: 40px; height: 40px; border-radius: 50%; }
+
+.home-container { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #667eea, #764ba2); }
+.hero { text-align: center; color: white; }
+.hero h1 { font-size: 3.5rem; margin-bottom: 20px; }
+.btn { padding: 12px 30px; margin: 10px; border: none; border-radius: 5px; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn.primary { background: #3498db; color: white; }
+.btn.secondary { background: #95a5a6; color: white; }
+
+.login-box { background: white; padding: 40px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); width: 400px; }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; }
+.form-group input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; }
+.alert.error { background: #e74c3c; color: white; padding: 10px; border-radius: 5px; margin-bottom: 20px; }

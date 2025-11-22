@@ -1,0 +1,76 @@
+/* css/dashboard.css - GIAO DIỆN SIÊU ĐẸP 2025 */
+.sidebar {
+    width: 280px;
+    background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+    color: white;
+    height: 100vh;
+    position: fixed;
+    padding: 2rem 1.5rem;
+    box-shadow: 5px 0 25px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+.sidebar .logo {
+    font-size: 2rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #fbbf24, #f59e0b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 2rem;
+}
+
+.avatar-img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border: 4px solid #475569;
+}
+
+.nav-link {
+    color: #94a3b8 !important;
+    padding: 14px 20px !important;
+    border-radius: 12px;
+    margin: 8px 0;
+    transition: all 0.3s;
+    font-weight: 500;
+}
+
+.nav-link:hover, .nav-link.active {
+    background: #334155 !important;
+    color: white !important;
+    transform: translateX(10px);
+}
+
+.main-content {
+    margin-left: 280px;
+    padding: 2rem;
+    background: #f8fafc;
+    min-height: 100vh;
+}
+
+.stat-card {
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    color: white;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.stat-card i {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    opacity: 0.9;
+}
+
+@media (max-width: 992px) {
+    .sidebar { width: 80px; padding: 2rem 0.5rem; text-align: center; }
+    .sidebar h6, .sidebar small, .sidebar .logo span { display: none; }
+    .main { margin-left: 80px; }
+}
